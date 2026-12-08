@@ -1,0 +1,197 @@
+[11:46:08.687] Tcp Connected => Seek4r0p6U9O
+[11:46:08.723] Tcp Connected => Mel4O5R9i
+[11:46:08.727] Tcp Connected => Viro5H0n8K3
+[11:46:10.719] Tcp Connected => Stix2J9I2q
+[11:46:31.151] [M] UDP connected remote=103.16.34.124:10018
+[11:46:31.170] [S1] UDP connected remote=103.16.34.124:10018
+[11:46:31.183] [S2] UDP connected remote=103.16.34.124:10018
+[11:46:31.194] [S3] UDP connected remote=103.16.34.124:10018
+[11:46:31.876] [M] -> PREPARE+POST sent
+[11:46:31.884] [S2] -> PREPARE+POST sent
+[11:46:31.890] [S1] -> PREPARE+POST sent
+[11:46:31.896] [S3] -> PREPARE+POST sent
+[11:46:32.979] [M]   [OK] JOIN_MATCH_FINISHED - in game
+[11:46:33.056] [S1]   [OK] JOIN_MATCH_FINISHED - in game
+[11:46:33.351] [S2]   [OK] JOIN_MATCH_FINISHED - in game
+[11:46:33.379] [S3]   [OK] JOIN_MATCH_FINISHED - in game
+[11:46:33.839] [S1]   [OK] JOIN_MATCH_FINISHED - in game
+[11:46:34.206] [S2]   [OK] JOIN_MATCH_FINISHED - in game
+[11:46:34.268] [S3]   [OK] JOIN_MATCH_FINISHED - in game
+[11:46:34.392] [M]   [OK] JOIN_MATCH_FINISHED - in game
+[11:46:51.161] [M] movement fallback identity/position initialized
+[11:46:51.186] [S1] movement fallback identity/position initialized
+[11:46:51.193] [S2] movement fallback identity/position initialized
+[11:46:51.204] [S3] movement fallback identity/position initialized
+[11:53:56.002] [S2] UDP closed reason=ended
+[11:53:56.016] [S3] UDP closed reason=ended
+[11:53:56.021] [M] UDP closed reason=ended
+[11:53:56.023] [S1] UDP closed reason=ended
+[11:57:12.860] Tcp Connected => Seek4r0p6U9O
+[11:57:12.880] Tcp Connected => Mel4O5R9i
+[11:57:12.884] Tcp Connected => Viro5H0n8K3
+[11:57:14.867] Tcp Connected => Stix2J9I2q
+[11:57:43.072] Tcp Connected => Seek4r0p6U9O
+[11:57:43.076] Tcp Connected => Mel4O5R9i
+[11:57:43.082] Tcp Connected => Viro5H0n8K3
+[11:58:13.437] Tcp Connected => Seek4r0p6U9O
+[11:58:13.444] Tcp Connected => Mel4O5R9i
+[11:58:13.451] Tcp Connected => Viro5H0n8K3
+[11:58:43.640] Tcp Connected => Seek4r0p6U9O
+[11:58:43.656] Tcp Connected => Mel4O5R9i
+[11:58:43.662] Tcp Connected => Viro5H0n8K3
+[11:59:13.920] Tcp Connected => Seek4r0p6U9O
+[11:59:13.932] Tcp Connected => Mel4O5R9i
+[11:59:13.937] Tcp Connected => Viro5H0n8K3
+[11:59:44.131] Tcp Connected => Seek4r0p6U9O
+[11:59:44.143] Tcp Connected => Mel4O5R9i
+[11:59:44.151] Tcp Connected => Viro5H0n8K3
+[12:00:14.399] Tcp Connected => Seek4r0p6U9O
+[12:00:14.408] Tcp Connected => Mel4O5R9i
+[12:00:14.412] Tcp Connected => Viro5H0n8K3
+[12:00:40.608] Tcp Connected => Seek4r0p6U9O
+[12:00:40.620] Tcp Connected => Mel4O5R9i
+[12:00:40.623] Tcp Connected => Viro5H0n8K3
+[12:00:42.720] Tcp Connected => Stix2J9I2q
+[12:01:11.133] [M] UDP connected remote=103.219.200.198:10017
+[12:01:11.171] [S1] UDP connected remote=103.219.200.198:10017
+[12:01:11.183] [S2] UDP connected remote=103.219.200.198:10017
+[12:01:11.196] [S3] UDP connected remote=103.219.200.198:10017
+[12:01:11.868] [S1] -> PREPARE+POST sent
+[12:01:11.872] [M] -> PREPARE+POST sent
+[12:01:11.876] [S2] -> PREPARE+POST sent
+[12:01:12.048] [S3] -> PREPARE+POST sent
+[12:01:12.989] [M]   [OK] JOIN_MATCH_FINISHED - in game
+[12:01:13.145] [S1]   [OK] JOIN_MATCH_FINISHED - in game
+[12:01:13.488] [S3]   [OK] JOIN_MATCH_FINISHED - in game
+[12:01:14.123] [S1]   [OK] JOIN_MATCH_FINISHED - in game
+[12:01:14.451] [M]   [OK] JOIN_MATCH_FINISHED - in game
+[12:01:31.164] [M] movement fallback identity/position initialized
+[12:01:31.187] [S1] movement fallback identity/position initialized
+[12:01:31.202] [S2] movement fallback identity/position initialized
+[12:01:31.216] [S3] movement fallback identity/position initialized
+[12:04:06.783] [M] UDP closed reason=ended
+[12:04:06.789] [S1] UDP closed reason=ended
+[12:04:06.792] [S3] UDP closed reason=ended
+[12:04:06.794] [S2] UDP closed reason=ended
+[12:07:44.112] Tcp Connected => Turn5e5l4
+[12:07:44.119] Tcp Connected => Maze5Q3H0f
+[12:07:44.126] Tcp Connected => Air2x6Z5
+[12:07:46.096] Tcp Connected => NOc45e574418
+[12:08:19.593] Tcp Connected => Seek4r0p6U9O
+[12:08:19.609] Tcp Connected => Mel4O5R9i
+[12:08:19.623] Tcp Connected => Viro5H0n8K3
+[12:08:21.595] Tcp Connected => Stix2J9I2q
+[12:08:35.800] [M] UDP connected remote=103.219.200.46:10018
+[12:08:35.830] [S1] UDP connected remote=103.219.200.46:10018
+[12:08:35.847] [S2] UDP connected remote=103.219.200.46:10018
+[12:08:35.860] [S3] UDP connected remote=103.219.200.46:10018
+[12:08:36.420] [M] -> PREPARE+POST sent
+[12:08:36.441] [S1] -> PREPARE+POST sent
+[12:08:36.460] [S2] -> PREPARE+POST sent
+[12:08:36.710] [S3] -> PREPARE+POST sent
+[12:08:37.492] [M]   [OK] JOIN_MATCH_FINISHED - in game
+[12:08:37.623] [S1]   [OK] JOIN_MATCH_FINISHED - in game
+[12:08:37.805] [S2]   [OK] JOIN_MATCH_FINISHED - in game
+[12:08:37.939] [S3]   [OK] JOIN_MATCH_FINISHED - in game
+[12:08:38.637] [S1]   [OK] JOIN_MATCH_FINISHED - in game
+[12:08:38.734] [S3]   [OK] JOIN_MATCH_FINISHED - in game
+[12:08:38.746] [S2]   [OK] JOIN_MATCH_FINISHED - in game
+[12:08:39.024] [M]   [OK] JOIN_MATCH_FINISHED - in game
+[12:08:49.807] Tcp Connected => Seek4r0p6U9O
+[12:08:49.811] Tcp Connected => Mel4O5R9i
+[12:08:49.817] Tcp Connected => Viro5H0n8K3
+[12:08:55.810] [M] movement fallback identity/position initialized
+[12:08:55.847] [S1] movement fallback identity/position initialized
+[12:08:55.861] [S2] movement fallback identity/position initialized
+[12:08:55.869] [S3] movement fallback identity/position initialized
+[12:09:20.018] Tcp Connected => Seek4r0p6U9O
+[12:09:20.032] Tcp Connected => Mel4O5R9i
+[12:09:20.039] Tcp Connected => Viro5H0n8K3
+[12:09:50.212] Tcp Connected => Seek4r0p6U9O
+[12:09:50.230] Tcp Connected => Mel4O5R9i
+[12:09:50.239] Tcp Connected => Viro5H0n8K3
+[12:10:20.416] Tcp Connected => Seek4r0p6U9O
+[12:10:20.427] Tcp Connected => Mel4O5R9i
+[12:10:20.437] Tcp Connected => Viro5H0n8K3
+[12:10:50.616] Tcp Connected => Seek4r0p6U9O
+[12:10:50.636] Tcp Connected => Mel4O5R9i
+[12:10:50.640] Tcp Connected => Viro5H0n8K3
+[12:11:20.822] Tcp Connected => Seek4r0p6U9O
+[12:11:20.836] Tcp Connected => Mel4O5R9i
+[12:11:20.843] Tcp Connected => Viro5H0n8K3
+[12:11:45.875] Tcp Connected => Seek4r0p6U9O
+[12:11:45.884] Tcp Connected => Mel4O5R9i
+[12:11:45.892] Tcp Connected => Viro5H0n8K3
+[12:11:47.876] Tcp Connected => Stix2J9I2q
+[12:12:06.339] [M] UDP connected remote=103.219.203.9:10018
+[12:12:06.386] [S1] UDP connected remote=103.219.203.9:10018
+[12:12:06.401] [S2] UDP connected remote=103.219.203.9:10018
+[12:12:06.415] [S3] UDP connected remote=103.219.203.9:10018
+[12:12:06.940] [M] -> PREPARE+POST sent
+[12:12:06.994] [S2] -> PREPARE+POST sent
+[12:12:06.998] [S1] -> PREPARE+POST sent
+[12:12:07.009] [S3] -> PREPARE+POST sent
+[12:12:08.142] [M]   [OK] JOIN_MATCH_FINISHED - in game
+[12:12:08.309] [S1]   [OK] JOIN_MATCH_FINISHED - in game
+[12:12:08.588] [S2]   [OK] JOIN_MATCH_FINISHED - in game
+[12:12:08.737] [S3]   [OK] JOIN_MATCH_FINISHED - in game
+[12:12:09.485] [S3]   [OK] JOIN_MATCH_FINISHED - in game
+[12:12:09.729] [M]   [OK] JOIN_MATCH_FINISHED - in game
+[12:12:26.352] [M] movement fallback identity/position initialized
+[12:12:26.392] [S1] movement fallback identity/position initialized
+[12:12:26.406] [S2] movement fallback identity/position initialized
+[12:12:26.418] [S3] movement fallback identity/position initialized
+[12:18:35.871] [M] UDP closed reason=ended
+[12:18:35.885] [S1] UDP closed reason=ended
+[12:18:35.888] [S2] UDP closed reason=ended
+[12:18:35.894] [S3] UDP closed reason=ended
+[12:19:00.385] Tcp Connected => Turn5e5l4
+[12:19:00.391] Tcp Connected => Maze5Q3H0f
+[12:19:00.395] Tcp Connected => Air2x6Z5
+[12:19:02.385] Tcp Connected => NOc45e574418
+[12:19:31.205] [M] UDP connected remote=103.219.200.67:10016
+[12:19:31.255] [S1] UDP connected remote=103.219.200.67:10016
+[12:19:31.293] [S2] UDP connected remote=103.219.200.67:10016
+[12:19:31.337] [S3] UDP connected remote=103.219.200.67:10016
+[12:19:31.829] [M] -> PREPARE+POST sent
+[12:19:31.844] [S1] -> PREPARE+POST sent
+[12:19:31.915] [S2] -> PREPARE+POST sent
+[12:19:31.963] [S3] -> PREPARE+POST sent
+[12:19:32.939] [S1]   [OK] JOIN_MATCH_FINISHED - in game
+[12:19:33.142] [S2]   [OK] JOIN_MATCH_FINISHED - in game
+[12:19:33.821] [S2]   [OK] JOIN_MATCH_FINISHED - in game
+[12:19:33.934] [S1]   [OK] JOIN_MATCH_FINISHED - in game
+[12:19:51.303] [M] movement fallback identity/position initialized
+[12:19:51.320] [S1] movement fallback identity/position initialized
+[12:19:51.334] [S2] movement fallback identity/position initialized
+[12:19:51.420] [S3] movement fallback identity/position initialized
+[12:22:06.416] [M] UDP closed reason=ended
+[12:22:06.428] [S1] UDP closed reason=ended
+[12:22:06.437] [S2] UDP closed reason=ended
+[12:22:06.444] [S3] UDP closed reason=ended
+[12:22:30.493] Tcp Connected => Seek4r0p6U9O
+[12:22:30.499] Tcp Connected => Mel4O5R9i
+[12:22:30.507] Tcp Connected => Viro5H0n8K3
+[12:22:32.497] Tcp Connected => Stix2J9I2q
+[12:23:00.694] Tcp Connected => Seek4r0p6U9O
+[12:23:00.707] Tcp Connected => Mel4O5R9i
+[12:23:00.716] Tcp Connected => Viro5H0n8K3
+[12:23:30.887] Tcp Connected => Seek4r0p6U9O
+[12:23:30.904] Tcp Connected => Mel4O5R9i
+[12:23:30.912] Tcp Connected => Viro5H0n8K3
+[12:24:01.082] Tcp Connected => Seek4r0p6U9O
+[12:24:01.096] Tcp Connected => Mel4O5R9i
+[12:24:01.104] Tcp Connected => Viro5H0n8K3
+[12:24:31.283] Tcp Connected => Seek4r0p6U9O
+[12:24:31.356] Tcp Connected => Mel4O5R9i
+[12:24:31.361] Tcp Connected => Viro5H0n8K3
+[12:25:01.496] Tcp Connected => Seek4r0p6U9O
+[12:25:01.555] Tcp Connected => Mel4O5R9i
+[12:25:01.565] Tcp Connected => Viro5H0n8K3
+[12:25:31.696] Tcp Connected => Seek4r0p6U9O
+[12:25:31.762] Tcp Connected => Mel4O5R9i
+[12:25:31.767] Tcp Connected => Viro5H0n8K3
+[12:25:48.136] [S1] UDP closed reason=ended
+[12:25:48.269] [S2] UDP closed reason=ended
+[12:25:48.274] [M] UDP closed reason=ended
+[12:25:48.280] [S3] UDP closed reason=ended

@@ -1,0 +1,703 @@
+[
+  
+  {
+    "model": "Realme RMX3700",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES | 2645 | 8",
+    "gpu": "Mali-G710"
+  },
+  {
+    "model": "OPPO CPH2611",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES VMH | 3021 | 9",
+    "gpu": "Adreno (TM) 720"
+  },
+  {
+    "model": "Samsung SM-G998B",
+    "android": "12",
+    "api": "31",
+    "cpu": "ARM64 FP ASIMD AES | 3122 | 10",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "Samsung SM-G998B",
+    "android": "12",
+    "api": "31",
+    "cpu": "ARM64 FP ASIMD AES | 2418 | 12",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "Poco M2102J20SG",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2446 | 8",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "Samsung SM-G998B",
+    "android": "12",
+    "api": "31",
+    "cpu": "ARM64 FP ASIMD AES | 2769 | 10",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "Realme RMX3700",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES | 2808 | 6",
+    "gpu": "Mali-G710"
+  },
+  {
+    "model": "OnePlus CPH2451",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2739 | 10",
+    "gpu": "Adreno (TM) 740"
+  },
+  {
+    "model": "Xiaomi 2201122G",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 3014 | 10",
+    "gpu": "Adreno (TM) 730"
+  },
+  {
+    "model": "Xiaomi 2201122G",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2942 | 10",
+    "gpu": "Adreno (TM) 730"
+  },
+  {
+    "model": "OnePlus CPH2451",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 2554 | 10",
+    "gpu": "Adreno (TM) 740"
+  },
+  {
+    "model": "Xiaomi 2201122G",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 3155 | 8",
+    "gpu": "Adreno (TM) 730"
+  },
+  {
+    "model": "OnePlus CPH2451",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2644 | 7",
+    "gpu": "Adreno (TM) 740"
+  },
+  {
+    "model": "Xiaomi 2201122G",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2945 | 10",
+    "gpu": "Adreno (TM) 730"
+  },
+  {
+    "model": "Samsung SM-G998B",
+    "android": "12",
+    "api": "31",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2916 | 6",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "OnePlus CPH2451",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 2315 | 7",
+    "gpu": "Adreno (TM) 740"
+  },
+  {
+    "model": "OPPO CPH2611",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES | 2634 | 8",
+    "gpu": "Adreno (TM) 720"
+  },
+  {
+    "model": "Samsung SM-G998B",
+    "android": "12",
+    "api": "31",
+    "cpu": "ARM64 FP ASIMD AES | 2557 | 8",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "Poco M2102J20SG",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 2528 | 8",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "Samsung SM-G998B",
+    "android": "12",
+    "api": "31",
+    "cpu": "ARM64 FP ASIMD AES VMH | 3067 | 6",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "OnePlus CPH2451",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2453 | 11",
+    "gpu": "Adreno (TM) 740"
+  },
+  {
+    "model": "Samsung SM-G998B",
+    "android": "12",
+    "api": "31",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2482 | 8",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "Poco M2102J20SG",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 2541 | 8",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "Poco M2102J20SG",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 2535 | 7",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "Realme RMX3700",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2605 | 8",
+    "gpu": "Mali-G710"
+  },
+  {
+    "model": "Samsung SM-G998B",
+    "android": "12",
+    "api": "31",
+    "cpu": "ARM64 FP ASIMD AES VMH | 3159 | 6",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "OnePlus CPH2451",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2496 | 12",
+    "gpu": "Adreno (TM) 740"
+  },
+  {
+    "model": "OPPO CPH2611",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES | 2390 | 9",
+    "gpu": "Adreno (TM) 720"
+  },
+  {
+    "model": "OnePlus CPH2451",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 2291 | 11",
+    "gpu": "Adreno (TM) 740"
+  },
+  {
+    "model": "Xiaomi 2201122G",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 3099 | 8",
+    "gpu": "Adreno (TM) 730"
+  },
+  {
+    "model": "OnePlus CPH2451",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 2229 | 11",
+    "gpu": "Adreno (TM) 740"
+  },
+  {
+    "model": "Xiaomi 2201122G",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 3190 | 10",
+    "gpu": "Adreno (TM) 730"
+  },
+  {
+    "model": "Poco M2102J20SG",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2455 | 7",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "OPPO CPH2611",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES | 2516 | 10",
+    "gpu": "Adreno (TM) 720"
+  },
+  {
+    "model": "Samsung SM-G998B",
+    "android": "12",
+    "api": "31",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2984 | 8",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "Samsung SM-G998B",
+    "android": "12",
+    "api": "31",
+    "cpu": "ARM64 FP ASIMD AES VMH | 3114 | 12",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "Realme RMX3700",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES | 2881 | 7",
+    "gpu": "Mali-G710"
+  },
+  {
+    "model": "OnePlus CPH2451",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2605 | 6",
+    "gpu": "Adreno (TM) 740"
+  },
+  {
+    "model": "Xiaomi 2201122G",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 3070 | 10",
+    "gpu": "Adreno (TM) 730"
+  },
+  {
+    "model": "OnePlus CPH2451",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2783 | 6",
+    "gpu": "Adreno (TM) 740"
+  },
+  {
+    "model": "OPPO CPH2611",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2809 | 7",
+    "gpu": "Adreno (TM) 720"
+  },
+  {
+    "model": "Realme RMX3700",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2787 | 7",
+    "gpu": "Mali-G710"
+  },
+  {
+    "model": "Realme RMX3700",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2674 | 8",
+    "gpu": "Mali-G710"
+  },
+  {
+    "model": "Poco M2102J20SG",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2563 | 7",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "OnePlus CPH2451",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2634 | 8",
+    "gpu": "Adreno (TM) 740"
+  },
+  {
+    "model": "OPPO CPH2611",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES | 2261 | 9",
+    "gpu": "Adreno (TM) 720"
+  },
+  {
+    "model": "Realme RMX3700",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES | 2651 | 6",
+    "gpu": "Mali-G710"
+  },
+  {
+    "model": "Realme RMX3700",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES | 2844 | 6",
+    "gpu": "Mali-G710"
+  },
+  {
+    "model": "Xiaomi 2201122G",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2949 | 8",
+    "gpu": "Adreno (TM) 730"
+  },
+  {
+    "model": "Realme RMX3700",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES | 2611 | 7",
+    "gpu": "Mali-G710"
+  },
+  {
+    "model": "OPPO CPH2611",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES | 2734 | 9",
+    "gpu": "Adreno (TM) 720"
+  },
+  {
+    "model": "OPPO CPH2611",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES | 2723 | 8",
+    "gpu": "Adreno (TM) 720"
+  },
+  {
+    "model": "Poco M2102J20SG",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 2441 | 7",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "Samsung SM-G998B",
+    "android": "12",
+    "api": "31",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2670 | 12",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "OnePlus CPH2451",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2283 | 6",
+    "gpu": "Adreno (TM) 740"
+  },
+  {
+    "model": "Xiaomi 2201122G",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 3062 | 10",
+    "gpu": "Adreno (TM) 730"
+  },
+  {
+    "model": "OnePlus CPH2451",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 2224 | 12",
+    "gpu": "Adreno (TM) 740"
+  },
+  {
+    "model": "Xiaomi 2201122G",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 2912 | 10",
+    "gpu": "Adreno (TM) 730"
+  },
+  {
+    "model": "Poco M2102J20SG",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 2504 | 8",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "Realme RMX3700",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2645 | 7",
+    "gpu": "Mali-G710"
+  },
+  {
+    "model": "Xiaomi 2201122G",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 3187 | 10",
+    "gpu": "Adreno (TM) 730"
+  },
+  {
+    "model": "Samsung SM-G998B",
+    "android": "12",
+    "api": "31",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2898 | 12",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "Xiaomi 2201122G",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 3020 | 8",
+    "gpu": "Adreno (TM) 730"
+  },
+  {
+    "model": "Poco M2102J20SG",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2476 | 7",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "Realme RMX3700",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2669 | 8",
+    "gpu": "Mali-G710"
+  },
+  {
+    "model": "Realme RMX3700",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES | 2783 | 7",
+    "gpu": "Mali-G710"
+  },
+  {
+    "model": "OnePlus CPH2451",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 2492 | 11",
+    "gpu": "Adreno (TM) 740"
+  },
+  {
+    "model": "OnePlus CPH2451",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2514 | 11",
+    "gpu": "Adreno (TM) 740"
+  },
+  {
+    "model": "Samsung SM-G998B",
+    "android": "12",
+    "api": "31",
+    "cpu": "ARM64 FP ASIMD AES | 3090 | 6",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "Realme RMX3700",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2879 | 6",
+    "gpu": "Mali-G710"
+  },
+  {
+    "model": "OPPO CPH2611",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES | 2247 | 8",
+    "gpu": "Adreno (TM) 720"
+  },
+  {
+    "model": "Realme RMX3700",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES | 2634 | 6",
+    "gpu": "Mali-G710"
+  },
+  {
+    "model": "OPPO CPH2611",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES | 2481 | 10",
+    "gpu": "Adreno (TM) 720"
+  },
+  {
+    "model": "Xiaomi 2201122G",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 2994 | 8",
+    "gpu": "Adreno (TM) 730"
+  },
+  {
+    "model": "Poco M2102J20SG",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 2598 | 7",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "Realme RMX3700",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2715 | 7",
+    "gpu": "Mali-G710"
+  },
+  {
+    "model": "Realme RMX3700",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES | 2799 | 8",
+    "gpu": "Mali-G710"
+  },
+  {
+    "model": "OPPO CPH2611",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES VMH | 3001 | 11",
+    "gpu": "Adreno (TM) 720"
+  },
+  {
+    "model": "OnePlus CPH2451",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 2416 | 9",
+    "gpu": "Adreno (TM) 740"
+  },
+  {
+    "model": "Poco M2102J20SG",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2467 | 7",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "Xiaomi 2201122G",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 3089 | 10",
+    "gpu": "Adreno (TM) 730"
+  },
+  {
+    "model": "OPPO CPH2611",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES | 2547 | 7",
+    "gpu": "Adreno (TM) 720"
+  },
+  {
+    "model": "Xiaomi 2201122G",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES VMH | 3071 | 8",
+    "gpu": "Adreno (TM) 730"
+  },
+  {
+    "model": "OnePlus CPH2451",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 2776 | 9",
+    "gpu": "Adreno (TM) 740"
+  },
+  {
+    "model": "Xiaomi 2201122G",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 2961 | 8",
+    "gpu": "Adreno (TM) 730"
+  },
+  {
+    "model": "OnePlus CPH2451",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 2610 | 6",
+    "gpu": "Adreno (TM) 740"
+  },
+  {
+    "model": "Poco M2102J20SG",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2583 | 8",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "OnePlus CPH2451",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2771 | 10",
+    "gpu": "Adreno (TM) 740"
+  },
+  {
+    "model": "OPPO CPH2611",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES | 2773 | 10",
+    "gpu": "Adreno (TM) 720"
+  },
+  {
+    "model": "Xiaomi 2201122G",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 2970 | 10",
+    "gpu": "Adreno (TM) 730"
+  },
+  {
+    "model": "OPPO CPH2611",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES | 3077 | 8",
+    "gpu": "Adreno (TM) 720"
+  },
+  {
+    "model": "OnePlus CPH2451",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES | 2353 | 6",
+    "gpu": "Adreno (TM) 740"
+  },
+  {
+    "model": "Samsung SM-G998B",
+    "android": "12",
+    "api": "31",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2329 | 8",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "OPPO CPH2611",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES VMH | 3113 | 10",
+    "gpu": "Adreno (TM) 720"
+  },
+  {
+    "model": "Realme RMX3700",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2761 | 7",
+    "gpu": "Mali-G710"
+  },
+  {
+    "model": "Samsung SM-G998B",
+    "android": "12",
+    "api": "31",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2759 | 6",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "Xiaomi 2201122G",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES VMH | 3034 | 10",
+    "gpu": "Adreno (TM) 730"
+  },
+  {
+    "model": "OPPO CPH2611",
+    "android": "14",
+    "api": "34",
+    "cpu": "ARM64 FP ASIMD AES VMH | 3039 | 6",
+    "gpu": "Adreno (TM) 720"
+  },
+  {
+    "model": "Samsung SM-G998B",
+    "android": "12",
+    "api": "31",
+    "cpu": "ARM64 FP ASIMD AES | 2474 | 6",
+    "gpu": "Adreno (TM) 660"
+  },
+  {
+    "model": "OnePlus CPH2451",
+    "android": "13",
+    "api": "33",
+    "cpu": "ARM64 FP ASIMD AES VMH | 2884 | 7",
+    "gpu": "Adreno (TM) 740"
+  }
+]

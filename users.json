@@ -1,0 +1,12 @@
+{
+  "ANURAG": {
+    "password": "SINGH",
+    "limit": 5000,
+    "used": 0
+  },
+  "AK": {
+    "password": "SINGH",
+    "limit": 1000,
+    "used": 4
+  }
+}
